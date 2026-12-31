@@ -19,12 +19,12 @@ Apri il terminale nella cartella del capitolo ed esegui lo script:
     python quadrato.py
 
 Il risultato è salvato nella stessa cartella, di solito come `figura.png`
-(`figura.svg` per le schede 7.1 e 7.2, `animazione.gif` nel capitolo 9).
+(`figura.svg` per le schede 7.1 e 7.2, `animazione.gif` nel capitolo 10).
 Tutti gli script usano lo stesso nome di file: rinomina la figura se vuoi
 conservarla prima di eseguirne un altro.
 
 Gli script del capitolo 2 aprono la finestra di turtle e non salvano file.
-Gli script dei capitoli 9 e 10 si importano tra loro: eseguili dalla loro
+Gli script dei capitoli 10 e 11 si importano tra loro: eseguili dalla loro
 cartella senza spostare i singoli file.
 
 ## Contenuto
@@ -39,8 +39,9 @@ cartella senza spostare i singoli file.
 | cap06 | Trasformazioni e simmetrie |
 | cap07 | Grafica vettoriale per stampa e plotter |
 | cap08 | Disegno generativo e variazioni automatiche |
-| cap09 | Dalle figure statiche all'animazione |
-| cap10 | Progetto finale: una tavola completa |
+| cap09 | Arte generativa |
+| cap10 | Dalle figure statiche all'animazione |
+| cap11 | Progetto finale: una tavola completa |
 
 I listati possono essere liberamente eseguiti, modificati e riutilizzati nei
 propri lavori. Il codice è fornito a scopo didattico, senza garanzie.
